@@ -1,0 +1,5 @@
+aws_region      = "ap-south-1"
+environment     = "dev"
+instance_type   = "t3.small"
+key_name        = "strapi-key"
+public_key_path = "/root/.ssh/id_rsa.pub"
